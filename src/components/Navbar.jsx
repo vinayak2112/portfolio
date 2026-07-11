@@ -1,75 +1,67 @@
 import React, { useState, useEffect } from "react";
 import { Link } from "react-scroll";
-import { navItems } from "../data/information";
+import { navItems, personalInfo } from "../data/information";
 
 function Navbar() {
-  const [activeSection, setActiveSection] = useState("main");
+  const [active, setActive] = useState("main");
+  const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+  const [isMobile, setIsMobile] = useState(
+    typeof window !== "undefined" && window.innerWidth < 860
+  );
 
   useEffect(() => {
-    const handleScroll = () => {
-      const scrollTop = window.scrollY;
-      const windowHeight = window.innerHeight;
-      const documentHeight = document.documentElement.scrollHeight;
+    const onResize = () => setIsMobile(window.innerWidth < 860);
+    onResize();
+    window.addEventListener("resize", onResize);
+    return () => window.removeEventListener("resize", onResize);
+  }, []);
 
-      // Check if we're at the bottom of the page
-      const isAtBottom = scrollTop + windowHeight >= documentHeight - 50;
-
-      if (isAtBottom) {
-        setActiveSection("subscribe");
-        return;
-      }
-
-      // Get all section positions
-      const sections = navItems.map((item) => item.to);
-      const offset = 150;
-
+  useEffect(() => {
+    const onScroll = () => {
+      setScrolled(window.scrollY > 20);
+      const top = window.scrollY;
+      const atBottom = top + window.innerHeight >= document.documentElement.scrollHeight - 60;
+      if (atBottom) { setActive("subscribe"); return; }
+      const sections = navItems.map((i) => i.to);
       for (let i = sections.length - 1; i >= 0; i--) {
-        const section = document.getElementById(sections[i]);
-        if (section) {
-          const rect = section.getBoundingClientRect();
-          if (rect.top <= offset) {
-            setActiveSection(sections[i]);
-            return;
-          }
-        }
+        const el = document.getElementById(sections[i]);
+        if (el && el.getBoundingClientRect().top <= 150) { setActive(sections[i]); return; }
       }
-
-      setActiveSection("main");
+      setActive("main");
     };
-
-    window.addEventListener("scroll", handleScroll);
-    handleScroll();
-    return () => window.removeEventListener("scroll", handleScroll);
+    window.addEventListener("scroll", onScroll);
+    onScroll();
+    return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
   return (
-    <>
-      <nav className="navbar navbar-expand-lg">
-        <div className="container-fluid">
-          <div className="collapse navbar-collapse" id="navbarSupportedContent">
-            <input type="checkbox" className="menu-btn" id="menu-btn" />
-            <label htmlFor="menu-btn" className="menu-icon">
-              <span className="nav-icon"></span>
-            </label>
-            <ul className="menu">
-              {navItems.map((item) => (
-                <li key={item.to}>
-                  <Link
-                    to={item.to}
-                    className={activeSection === item.to ? "active" : ""}
-                    smooth={true}
-                    duration={1000}
-                    offset={-50}
-                  >
-                    {item.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </div>
-      </nav>
-    </>
+    <nav className={`nav ${scrolled ? "scrolled" : ""} ${open ? "open" : ""}`}>
+      <div className="nav__inner">
+        <Link to="main" smooth={isMobile ? "easeOutCubic" : false} duration={isMobile ? 450 : 0} className="nav__logo" onClick={() => setOpen(false)}>
+          <span className="dot" /> {personalInfo.monogram}<b>.</b>
+        </Link>
+        <ul className="nav__menu">
+          {navItems.map((item) => (
+            <li key={item.to}>
+              <Link
+                to={item.to}
+                className={`nav__link ${active === item.to ? "active" : ""}`}
+                smooth={isMobile ? "easeOutCubic" : false}
+                duration={isMobile ? 450 : 0}
+                offset={-60}
+                onClick={() => setOpen(false)}
+              >
+                {item.label}
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <button className="nav__toggle" aria-label="Toggle menu" onClick={() => setOpen((o) => !o)}>
+          <span />
+        </button>
+      </div>
+    </nav>
   );
 }
 

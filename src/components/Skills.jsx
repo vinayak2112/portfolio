@@ -4,20 +4,31 @@ import { TechIcons } from "../data/icons";
 
 function Skills() {
   return (
-    <div id="skills">
-      <div className="skills-heading">
-        <h1>{skillsData.heading}</h1>
-        <p>{skillsData.subheading}</p>
-      </div>
-      <div className="skills-container">
-        {skillsData.skills.map((skill, index) => (
-          <div className="skill-card" key={index}>
-            <span className="skill-icon">{TechIcons[skill.iconKey]}</span>
-            <span className="skill-name">{skill.name}</span>
+    <section id="skills" className="section">
+      <div className="container">
+        <div className="sec-head reveal">
+          <span className="kicker">{skillsData.kicker}</span>
+          <h2 className="sec-title">{skillsData.heading}</h2>
+          <p className="sec-sub">{skillsData.subheading}</p>
+        </div>
+        <div className="skills__grid reveal">
+          {skillsData.skills.map((s, i) => (
+            <div className="skill" key={i}>
+              {TechIcons[s.iconKey]}
+              <span>{s.name}</span>
+            </div>
+          ))}
+        </div>
+        <div className="focus reveal">
+          <div className="focus__label">{"// focus areas"}</div>
+          <div className="focus__pills">
+            {skillsData.focusAreas.map((f, i) => (
+              <span className="pill" key={i}>{f}</span>
+            ))}
           </div>
-        ))}
+        </div>
       </div>
-    </div>
+    </section>
   );
 }
 

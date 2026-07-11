@@ -4,59 +4,42 @@ import { AchievementIcons } from "../data/icons";
 
 function Achievements() {
   return (
-    <div id="achievements">
-      <div className="ach-heading">
-        <h1>{achievementsData.heading}</h1>
-        <p>{achievementsData.subheading}</p>
-      </div>
-
-      <div className="ach-container">
-        <div className="ach-section">
-          <h2>{achievementsData.achievementsCategory}</h2>
-          <div className="ach-grid">
-            {achievementsData.achievements.map((ach, index) => (
-              <a
-                href={ach.link}
-                target="_blank"
-                rel="noreferrer"
-                className="ach-card"
-                key={index}
-              >
-                <span className="ach-icon">
-                  {AchievementIcons[ach.iconKey]}
-                </span>
-                <h3>{ach.title}</h3>
-                <span className="ach-subtitle">{ach.subtitle}</span>
-                <p>{ach.description}</p>
-              </a>
-            ))}
-          </div>
+    <section id="achievements" className="section">
+      <div className="container">
+        <div className="sec-head reveal">
+          <span className="kicker">{achievementsData.kicker}</span>
+          <h2 className="sec-title">{achievementsData.heading}</h2>
+          <p className="sec-sub">{achievementsData.subheading}</p>
         </div>
 
-        <div className="ach-section">
-          <h2>{achievementsData.certificationsCategory}</h2>
-          <div className="cert-grid">
-            {achievementsData.certifications.map((cert, index) => (
-              <a
-                href={cert.link}
-                target="_blank"
-                rel="noreferrer"
-                className="cert-card"
-                key={index}
-              >
-                <span className="cert-icon">
-                  {AchievementIcons[cert.iconKey]}
-                </span>
-                <div className="cert-info">
-                  <h3>{cert.name}</h3>
-                  <span>{cert.issuer}</span>
-                </div>
-              </a>
-            ))}
-          </div>
+        <div className="work__group">{achievementsData.achievementsCategory}</div>
+        <div className="awards__grid">
+          {achievementsData.achievements.map((a, i) => (
+            <a className="award reveal" key={i} href={a.link} target="_blank" rel="noreferrer">
+              <div className="award__icon">{AchievementIcons[a.iconKey]}</div>
+              <div className="award__title">{a.title}</div>
+              <div className="award__sub">{a.subtitle}</div>
+              <div className="award__desc">{a.description}</div>
+            </a>
+          ))}
+        </div>
+
+        <div className="work__group">{achievementsData.certificationsCategory}</div>
+        <div className="certs">
+          {achievementsData.certifications.map((c, i) => (
+            <a className="cert reveal" key={i} href={c.link} target="_blank" rel="noreferrer">
+              <span className="cert__icon">{AchievementIcons[c.iconKey]}</span>
+              <span>
+                <span className="cert__name">{c.name}</span>
+                <br />
+                <span className="cert__issuer">{c.issuer}</span>
+              </span>
+              <span className="cert__go">verify &rarr;</span>
+            </a>
+          ))}
         </div>
       </div>
-    </div>
+    </section>
   );
 }
 

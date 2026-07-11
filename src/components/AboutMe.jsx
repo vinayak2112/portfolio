@@ -1,34 +1,35 @@
 import React from "react";
-import featureimage from "../images/pp.JPG";
-import pdf from "../images/resume.pdf";
 import { aboutData } from "../data/information";
+import pdf from "../images/resume.pdf";
+import portrait from "../images/pp.JPG";
 
 function AboutMe() {
   return (
-    <div id="features">
-      <div className="features-model">
-        <img src={featureimage} alt="featureimg" />
-      </div>
-
-      <div className="features-right">
-        <div className="features-header">
-          <h1 className="desktop-heading">{aboutData.desktopHeading}</h1>
-          <h1 className="mobile-heading">{aboutData.mobileHeading}</h1>
-        </div>
-
-        <div className="features-text">
-          {aboutData.paragraphs.map((paragraph, index) => (
-            <p key={index}>{paragraph}</p>
-          ))}
-
-          <div className="header-btns">
-            <a download={aboutData.cvFileName} href={pdf} className="cv-btn2">
-              <button>Download CV</button>
+    <section id="features" className="section">
+      <div className="container">
+        <div className="about__grid">
+          <div className="about__portrait reveal">
+            <img src={portrait} alt="Vinayak Nandikole" />
+            <span className="about__tag">{"// full-stack + AI"}</span>
+          </div>
+          <div className="about__body reveal">
+            <span className="kicker">{aboutData.kicker}</span>
+            <h2 className="sec-title" style={{ marginBottom: 20 }}>{aboutData.desktopHeading}</h2>
+            {aboutData.paragraphs.map((p, i) => (
+              <p key={i}>{p}</p>
+            ))}
+            <div className="about__chips">
+              {aboutData.competencies.map((c, i) => (
+                <span className="chip" key={i}>{c}</span>
+              ))}
+            </div>
+            <a className="btn btn--primary" href={pdf} download={aboutData.cvFileName}>
+              Download Resume
             </a>
           </div>
         </div>
       </div>
-    </div>
+    </section>
   );
 }
 

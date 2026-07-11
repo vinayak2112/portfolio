@@ -1,67 +1,70 @@
 import React from "react";
 import { projectsData } from "../data/information";
 
-function Projects() {
+function ProjectCard({ p }) {
   return (
-    <div id="services">
-      <div className="s-heading">
-        <h1>{projectsData.heading}</h1>
-        <p>{projectsData.subheading}</p>
+    <div className={`pcard reveal ${p.featured ? "pcard--featured" : ""}`}>
+      <div className="pcard__head">
+        <span className="pcard__badge">{p.category}</span>
+        <span className="pcard__co">{p.company}</span>
       </div>
-
-      <h2 className="project-category">{projectsData.professionalCategory}</h2>
-      <div className="pro-container">
-        {projectsData.professionalProjects.map((project, index) => (
-          <a
-            href={project.link}
-            target="_blank"
-            rel="noreferrer"
-            className="pro-card"
-            key={index}
-          >
-            <div className="pro-header">
-              <h3>{project.title}</h3>
-              <span className="pro-company">{project.company}</span>
-            </div>
-            <span className="pro-tech">{project.tech}</span>
-            <p>{project.description}</p>
-            <div className="pro-highlights">
-              {project.highlights.map((h, i) => (
-                <span key={i} className="highlight-tag">
-                  {h}
-                </span>
-              ))}
-            </div>
-          </a>
+      <h3 className="pcard__title">{p.title}</h3>
+      <div className="pcard__tech">{p.tech}</div>
+      <p className="pcard__desc">{p.description}</p>
+      <div className="pcard__tags">
+        {p.highlights.map((h, i) => (
+          <span className="ptag" key={i}>{h}</span>
         ))}
       </div>
-
-      <h2 className="project-category">{projectsData.personalCategory}</h2>
-      <div className="personal-container">
-        {projectsData.personalProjects.map((project, index) => (
-          <a
-            href={project.link}
-            target="_blank"
-            rel="noreferrer"
-            className="personal-card"
-            key={index}
-          >
-            {project.image && (
-              <div className="personal-card-image">
-                <img
-                  src={require(`../images/${project.image}`)}
-                  alt={project.title}
-                />
-              </div>
-            )}
-            <div className="personal-card-content">
-              <h3>{project.title}</h3>
-              <p>{project.description}</p>
-            </div>
-          </a>
-        ))}
-      </div>
+      {p.link && (
+        <a className="pcard__link" href={p.link} target="_blank" rel="noreferrer">
+          {/github/i.test(p.link) ? "GitHub" : "View live"} &rarr;
+        </a>
+      )}
     </div>
+  );
+}
+
+function Projects() {
+  const ai = projectsData.professionalProjects.filter((p) => p.category === "AI & Automation");
+  const fs = projectsData.professionalProjects.filter((p) => p.category === "Full-Stack");
+  return (
+    <section id="services" className="section">
+      <div className="container">
+        <div className="sec-head reveal">
+          <span className="kicker">{projectsData.kicker}</span>
+          <h2 className="sec-title">{projectsData.heading}</h2>
+          <p className="sec-sub">{projectsData.subheading}</p>
+        </div>
+
+        <div className="work__group">AI, Automation &amp; Developer Tooling</div>
+        <div className="work__grid">
+          {ai.map((p, i) => <ProjectCard p={p} key={i} />)}
+        </div>
+
+        <div className="work__group">Full-Stack Engineering</div>
+        <div className="work__grid">
+          {fs.map((p, i) => <ProjectCard p={p} key={i} />)}
+        </div>
+
+        <div className="work__group">Playground</div>
+        <div className="play__grid">
+          {projectsData.personalProjects.map((p, i) => (
+            <a className="playcard reveal" key={i} href={p.link} target="_blank" rel="noreferrer">
+              {p.image && (
+                <div className="playcard__img">
+                  <img src={require(`../images/${p.image}`)} alt={p.title} />
+                </div>
+              )}
+              <div className="playcard__body">
+                <h4>{p.title}</h4>
+                <p>{p.description}</p>
+              </div>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
   );
 }
 

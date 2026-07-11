@@ -3,31 +3,35 @@ import { experienceData } from "../data/information";
 
 function Experience() {
   return (
-    <div id="experience">
-      <div className="exp-heading">
-        <h1>{experienceData.heading}</h1>
-        <p>{experienceData.subheading}</p>
-      </div>
-      <div className="timeline">
-        {experienceData.experiences.map((exp, index) => (
-          <div className="timeline-item" key={index}>
-            <div className="timeline-dot"></div>
-            <div className="timeline-content">
-              <div className="timeline-header">
-                <h3>{exp.role}</h3>
-                <span className="company">{exp.company}</span>
+    <section id="experience" className="section">
+      <div className="container">
+        <div className="sec-head reveal">
+          <span className="kicker">{experienceData.kicker}</span>
+          <h2 className="sec-title">{experienceData.heading}</h2>
+          <p className="sec-sub">{experienceData.subheading}</p>
+        </div>
+        <div className="timeline">
+          {experienceData.experiences.map((e, i) => (
+            <div className="tl reveal" key={i}>
+              <span className="tl__dot" />
+              <div className="tl__card">
+                <div className="tl__top">
+                  <div className="tl__role">
+                    {e.role} <span className="tl__co">· {e.company}</span>
+                  </div>
+                  <div className="tl__period">{e.period}</div>
+                </div>
+                <ul className="tl__list">
+                  {e.highlights.map((h, j) => (
+                    <li key={j}>{h}</li>
+                  ))}
+                </ul>
               </div>
-              <div className="timeline-period">{exp.period}</div>
-              <ul className="timeline-highlights">
-                {exp.highlights.map((highlight, i) => (
-                  <li key={i}>{highlight}</li>
-                ))}
-              </ul>
             </div>
-          </div>
-        ))}
+          ))}
+        </div>
       </div>
-    </div>
+    </section>
   );
 }
 

@@ -3,9 +3,16 @@
 // ============================================
 export const personalInfo = {
   name: "Vinayak Nandikole",
-  title: "Full-Stack Engineer | AI-Assisted Development & Automation",
+  monogram: "VN",
+  title: "Full-Stack Engineer",
+  roles: [
+    "Full-Stack Engineer",
+    "AI-Assisted Builder",
+    "Automation Engineer",
+    "Agentic Systems + MERN",
+  ],
   tagline:
-    "Building production web platforms serving up to 50K applicants/year at Teach For India, now growing into AI-assisted development and automation: Claude Code, agentic workflows, MCP, and CI/CD.",
+    "I build production web platforms serving up to 50K applicants/year at Teach For India, and I'm going deep on AI-assisted development, agentic workflows (Claude Code, MCP), and automation.",
   github: "https://github.com/vinnu9112",
   linkedin: "https://www.linkedin.com/in/vinayak-nandikole",
   email: "vinayaknandikole2158@gmail.com",
@@ -13,16 +20,46 @@ export const personalInfo = {
   twitter: "https://x.com/vinayak_9112",
 };
 
+// Hero quick-stats + impact band
+export const stats = [
+  { value: "3.5+", label: "Years shipping" },
+  { value: "50K", label: "Applicants / yr served" },
+  { value: "2,000+", label: "Commits" },
+  { value: "6+", label: "Production platforms" },
+];
+
+export const metrics = [
+  { value: "50K+", label: "Applicants served / year" },
+  { value: "2,000+", label: "Commits as primary contributor" },
+  { value: "90%", label: "Faster Salesforce deploys" },
+  { value: "36%", label: "Fewer clicks (portal revamp)" },
+  { value: "15%", label: "Lower production error rate" },
+  { value: "7", label: "MCP servers built" },
+];
+
 // ============================================
 // ABOUT SECTION
 // ============================================
 export const aboutData = {
-  desktopHeading: "Professional Overview",
-  mobileHeading: "About Me",
+  desktopHeading: "About",
+  mobileHeading: "About",
+  kicker: "who i am",
   paragraphs: [
-    "I'm a Full-Stack Engineer on the Teach For India Technology Team and a primary contributor (2,000+ commits) across three flagship portals (Fellowship, up to 50K applicants/year; Volunteer; and Internship) that drive nationwide recruitment and operations.",
-    "My core stack is React, Node.js, Express, MongoDB, Redis and Bull, with deep work in Salesforce integration (jsforce, bidirectional sync across 8+ objects), multi-provider OAuth via Passport.js, Algolia search, and an in-house assessment platform featuring video proctoring (TensorFlow.js) and Whisper transcription on AWS S3.",
-    "I'm increasingly focused on AI-assisted development and automation: building Claude Code workflows (slash commands, subagents, MCP), CI/CD pipelines, and an agentic multi-agent mesh (LangGraph + Claude). I care about clean architecture, reliability, and turning messy enterprise workflows into automated, dependable products.",
+    "I'm a Full-Stack Engineer on the Teach For India technology team and a primary contributor (2,000+ commits) across three production portals, including the Fellowship platform that serves up to 50K applicants a year.",
+    "My core stack is React, Node.js, Express and MongoDB, with deep work in Salesforce integration, Algolia search, video proctoring (TensorFlow.js) and queue-driven pipelines on Bull + Redis.",
+    "Lately I build with AI as a first-class tool: Claude Code agentic workflows (slash commands, subagents, MCP), a multi-agent SDLC mesh with LangGraph, and CI/CD automation. I like turning tangled enterprise workflows into clean, automated, reliable products.",
+  ],
+  competencies: [
+    "AI-Assisted Development",
+    "Agentic Workflows",
+    "LLM Integration",
+    "MCP",
+    "Workflow Automation",
+    "Full-Stack (MERN)",
+    "REST APIs & Microservices",
+    "CI/CD & DevEx",
+    "System Design",
+    "Enterprise Integration",
   ],
   cvFileName: "Vinayak_Nandikole.pdf",
 };
@@ -32,7 +69,8 @@ export const aboutData = {
 // ============================================
 export const experienceData = {
   heading: "Experience",
-  subheading: "My professional journey",
+  kicker: "where i've worked",
+  subheading: "Shipping production software across web, data and AI tooling",
   experiences: [
     {
       company: "Teach For India",
@@ -40,11 +78,10 @@ export const experienceData = {
       period: "Aug 2023 - Present",
       location: "Pune, India",
       highlights: [
-        "Primary contributor (2,000+ commits) across three production portals (Fellowship up to 50K applicants/year, Volunteer, Internship); led the Volunteer matching-2.0 revamp end-to-end from UX design through production deployment",
-        "Co-built an in-house test/assessment engine (online test, Critical Thinking, Problem Solving) that retired a paid third-party vendor (AMCAT); built Bull-queue scoring, automated test-regeneration approvals, and idempotent abort/submit recovery",
-        "Owned the bidirectional Salesforce-MongoDB integration (jsforce) across 8+ objects with reusable picklist value-mapping, atomic upserts, and multi-provider OAuth (Google/LinkedIn, OTP) via Passport.js",
-        "Drove AI-assisted developer tooling and DevEx: Claude Code slash commands and subagents, MCP integrations (incl. Sentry MCP), and multiple technical BRDs that fed into implementation",
-        "Hardened production reliability under live traffic using Sentry, cutting error rate by 15% and resolving 50+ production bugs; enhanced the Kitchen admin dashboard (mock-application QA, interview-slot automation, feature-flag rollouts)",
+        "Primary contributor (2,000+ commits) across three production portals - Fellowship (up to 50K applicants/year), Volunteer and Internship; led the Volunteer matching-2.0 revamp end-to-end",
+        "Co-built an in-house test/assessment engine that retired a paid third-party vendor (AMCAT); Bull-queue scoring, automated test-regeneration approvals and idempotent abort/submit recovery",
+        "Owned the bidirectional Salesforce-MongoDB integration (jsforce) across 8+ objects with reusable picklist value-mapping, atomic upserts and multi-provider OAuth via Passport.js",
+        "Drove AI-assisted developer tooling / DevEx: Claude Code slash commands and subagents, MCP integrations (incl. Sentry MCP), and multiple technical BRDs; hardened reliability with Sentry (error rate down 15%)",
       ],
     },
     {
@@ -54,7 +91,7 @@ export const experienceData = {
       location: "Pune, India",
       highlights: [
         "Migrated PL/SQL packages to SQL for the Oracle to Snowflake data warehouse transition, ensuring zero data loss across production schemas",
-        "Collaborated in a cross-functional Git/GitHub workflow with code reviews, issue tracking, and release cadences on a multi-engineer data modernization team",
+        "Worked in a cross-functional Git/GitHub workflow with code reviews, issue tracking and release cadences on a multi-engineer data modernization team",
       ],
     },
   ],
@@ -64,8 +101,9 @@ export const experienceData = {
 // SKILLS DATA
 // ============================================
 export const skillsData = {
-  heading: "Tech Stack",
-  subheading: "Technologies I work with",
+  heading: "Toolbox",
+  kicker: "what i build with",
+  subheading: "Technologies I use day to day",
   skills: [
     { name: "React", iconKey: "react" },
     { name: "Redux", iconKey: "redux" },
@@ -84,73 +122,91 @@ export const skillsData = {
     { name: "Docker", iconKey: "docker" },
     { name: "Git", iconKey: "git" },
   ],
+  focusAreas: [
+    "Anthropic Claude API",
+    "Claude Code",
+    "MCP (Model Context Protocol)",
+    "LangGraph",
+    "Agentic / Multi-Agent Systems",
+    "Prompt Engineering",
+    "Workflow Automation",
+    "REST APIs",
+    "Microservices",
+    "Bull / BullMQ Queues",
+    "Algolia Search",
+    "OAuth / SSO",
+    "GitHub Actions CI/CD",
+    "System Design",
+  ],
 };
 
 // ============================================
 // PROJECTS DATA
 // ============================================
 export const projectsData = {
-  heading: "Projects",
-  subheading: "Professional work and personal projects",
-  professionalCategory: "Professional Projects",
-  personalCategory: "Just for Fun",
+  heading: "Selected Work",
+  kicker: "things i've built",
+  subheading: "Production platforms, AI automation and developer tooling",
   professionalProjects: [
-    {
-      title: "Fellowship Application Portal",
-      company: "Teach For India",
-      tech: "React 18 • Node.js • MongoDB • Bull/Redis • TensorFlow.js • Whisper • AWS S3",
-      description:
-        "A 3-app monorepo (Express REST API, React 18 applicant portal, React admin Kitchen) with cohort-scoped MongoDB collections for year-over-year isolation. Includes an in-house assessment engine, browser-based video proctoring with in-browser face verification (TensorFlow.js), a recorder with Whisper transcription, and dynamic PDF generation.",
-      highlights: [
-        "50K applicants / year",
-        "In-house assessment engine",
-        "Video proctoring (TensorFlow.js)",
-      ],
-      link: "https://apply.teachforindia.org/",
-    },
     {
       title: "CATIA Agentic Mesh",
       company: "Freelance",
+      category: "AI & Automation",
+      featured: true,
       tech: "Python • LangGraph • Claude API • MCP • FastAPI • Docker • Azure",
       description:
-        "A multi-agent mesh that automates the SDLC for CATIA customizations across Jira, Confluence, HP-ALM, GitLab and ServiceNow, orchestrated with LangGraph and Claude (cost-aware Opus/Sonnet/Haiku routing). Structural human-in-the-loop with RBAC-gated approvals and 7 MCP servers; now in active use by the client's team.",
-      highlights: ["Multi-agent / LangGraph", "7 MCP servers", "In active use"],
-      link: "https://github.com/vinayak2112",
+        "A multi-agent mesh that automates the SDLC for CATIA customizations across Jira, Confluence, HP-ALM, GitLab and ServiceNow. Orchestrated with LangGraph and Claude (Opus/Sonnet/Haiku routing), structural human-in-the-loop with RBAC-gated approvals, and 7 MCP servers. In active use by the client's engineering team.",
+      highlights: ["Multi-agent / LangGraph", "7 MCP servers", "Human-in-the-loop"],
+      link: "https://github.com/vinnu9112",
     },
     {
       title: "Salesforce Version Control & AI DevEx (CORE)",
       company: "Teach For India",
+      category: "AI & Automation",
       tech: "GitHub Actions • Salesforce DX • sfdx-git-delta • Claude Code • MCP",
       description:
-        "Built Git version control and CI/CD from scratch for a production Salesforce org used by a 3-developer non-Git team: delta-only deploys, JWT auth, and configurable Apex test strategies. Authored 10 Claude Code slash commands plus a deploy-impact-reviewer subagent and a Salesforce DX MCP integration so non-Git users ship safely.",
+        "Git version control and CI/CD from scratch for a production Salesforce org used by a non-Git team: delta-only deploys, JWT auth, configurable Apex tests. Plus 10 Claude Code slash commands, a deploy-impact-reviewer subagent and a Salesforce DX MCP integration so non-Git users ship safely.",
       highlights: ["10 slash commands", "Delta CI/CD", "Deploy-risk subagent"],
-      link: "https://github.com/vinayak2112",
+      link: "https://github.com/vinnu9112",
+    },
+    {
+      title: "Fellowship Application Portal",
+      company: "Teach For India",
+      category: "Full-Stack",
+      tech: "React 18 • Node.js • MongoDB • Bull/Redis • TensorFlow.js • Whisper • AWS S3",
+      description:
+        "A 3-app MERN monorepo (Express API, React 18 portal, React admin) serving up to 50K applicants/year. Cohort-scoped MongoDB collections, an in-house assessment engine, browser-based video proctoring with in-browser TensorFlow.js face verification, Whisper transcription and dynamic PDF generation.",
+      highlights: ["50K applicants/yr", "In-house assessments", "Video proctoring"],
+      link: "https://apply.teachforindia.org/",
     },
     {
       title: "Volunteer Management System",
       company: "Teach For India",
+      category: "Full-Stack",
       tech: "React • Material UI • Algolia • Salesforce • Bull Queue",
       description:
-        "Led the matching-2.0 revamp (3,500+ line rebuild): an action-first wizard with chips/cards replacing dropdowns, global search with auto-suggestions, and step-wise auto-scroll. Engineered an Algolia search layer (filter-DSL adapter, query deduplication, faceted availability counts) over a queue-based Salesforce sync.",
-      highlights: ["36% fewer clicks", "Algolia search", "matching-2.0 revamp"],
+        "Led the matching-2.0 revamp (3,500+ line rebuild): a React + Context action-first wizard, an Algolia search layer (filter-DSL adapter, query dedup, faceted counts) and a FormAssembly prefill generator. Cut clicks ~36%.",
+      highlights: ["36% fewer clicks", "Algolia search", "matching-2.0"],
       link: "https://volunteer.teachforindia.org/",
     },
     {
       title: "Crossroads Integration Layer",
       company: "Teach For India",
+      category: "AI & Automation",
       tech: "Node.js • Express • Google Directory API • OAuth2 • Algolia",
       description:
-        "Built a Salesforce-driven Google Workspace Directory API microservice (bulk-assign REST endpoint, lazy OAuth2 client, parallel batching, idempotent conflict handling, RBAC) that auto-provisions fellow accounts into Google Groups, plus a recordType-aware Salesforce-to-Algolia sync unifying volunteer and internship search.",
+        "A Salesforce-driven Google Workspace Directory API microservice (OAuth2, parallel batching, idempotent conflict handling, RBAC) that auto-provisions fellows into Google Groups, plus a recordType-aware Salesforce-to-Algolia search sync.",
       highlights: ["Google Groups automation", "OAuth2 + RBAC", "recordType sync"],
-      link: "https://github.com/vinayak2112",
+      link: "https://github.com/vinnu9112",
     },
     {
       title: "Student Achievement Tracker (SAT)",
       company: "Teach For India",
+      category: "Full-Stack",
       tech: "TypeScript • Express • Prisma • PostgreSQL • React • Vite • BullMQ • AWS ECS",
       description:
-        "Owning and extending SAT, an enterprise TypeScript monorepo tracking student assessment data across 8 cities (28,000+ students, 433 schools). Express + Prisma + PostgreSQL REST API with Zod validation, a Vite + React 18 frontend, a BullMQ worker, a Salesforce sync service, and AWS ECS + S3/CloudFront CI/CD.",
-      highlights: ["28K+ students", "TypeScript monorepo", "AWS ECS CI/CD"],
+        "Owning and extending an enterprise TypeScript monorepo that tracks student assessment data across 8 cities. Express + Prisma + PostgreSQL API, Vite + React frontend, a BullMQ worker and a Salesforce sync, on AWS ECS + S3/CloudFront CI/CD.",
+      highlights: ["TypeScript monorepo", "Prisma + Postgres", "AWS ECS CI/CD"],
       link: "https://saturn.teachforindia.org/",
     },
   ],
@@ -158,7 +214,7 @@ export const projectsData = {
     {
       title: "Text Utils",
       description:
-        "Text analysis tool for word count, character count, and removing extra spaces.",
+        "Text analysis tool for word count, character count and cleaning up extra spaces.",
       link: "https://vinnu9112.github.io/text-utils/",
       image: "p1.png",
     },
@@ -183,15 +239,16 @@ export const projectsData = {
 // ============================================
 export const achievementsData = {
   heading: "Achievements & Certifications",
+  kicker: "proof of work",
   subheading: "Recognition and credentials",
-  achievementsCategory: "Coding Achievements",
+  achievementsCategory: "Coding",
   certificationsCategory: "Certifications",
   achievements: [
     {
       iconKey: "hackerrank",
       title: "4 Star Coder",
       subtitle: "HackerRank C++",
-      description: "Achieved 4-star rating in C++ problem solving",
+      description: "4-star rating in C++ problem solving",
       link: "https://www.hackerrank.com/profile/vinayaknandikol1",
     },
     {
@@ -203,9 +260,9 @@ export const achievementsData = {
     },
     {
       iconKey: "leetcode",
-      title: "150+ Problems",
+      title: "150+ Solved",
       subtitle: "LeetCode",
-      description: "Proficiency in data structures and algorithms",
+      description: "Data structures, algorithms and system design",
       link: "https://leetcode.com/vinnnu/",
     },
   ],
@@ -230,7 +287,7 @@ export const achievementsData = {
     },
     {
       iconKey: "azure",
-      name: "AZ-900: Microsoft Azure Fundamentals",
+      name: "AZ-900: Azure Fundamentals",
       issuer: "Microsoft",
       link: "https://www.credly.com/badges/55674b14-9c97-4eb2-bee4-331f3869ba0f/linked_in_profile",
     },
@@ -243,10 +300,10 @@ export const achievementsData = {
 export const navItems = [
   { to: "main", label: "Home" },
   { to: "features", label: "About" },
-  { to: "skills", label: "Skills" },
+  { to: "skills", label: "Toolbox" },
   { to: "experience", label: "Experience" },
-  { to: "services", label: "Projects" },
-  { to: "achievements", label: "Achievements" },
+  { to: "services", label: "Work" },
+  { to: "achievements", label: "Awards" },
   { to: "subscribe", label: "Contact" },
 ];
 
@@ -254,27 +311,14 @@ export const navItems = [
 // CONTACT DATA
 // ============================================
 export const contactData = {
-  heading: "Contact Me",
+  heading: "Let's build something",
+  kicker: "get in touch",
+  blurb:
+    "Open to roles where AI, automation and software engineering meet. If that's you, let's talk.",
   socialLinks: [
-    {
-      name: "phone",
-      url: "tel:+918830231912",
-      iconKey: "phone",
-    },
-    {
-      name: "instagram",
-      url: "https://www.instagram.com/vinayak.nandikole",
-      iconKey: "instagram",
-    },
-    {
-      name: "email",
-      url: "mailto:vinayaknandikole2158@gmail.com",
-      iconKey: "gmail",
-    },
-    {
-      name: "twitter",
-      url: "https://x.com/vinayak_9112",
-      iconKey: "twitter",
-    },
+    { name: "email", url: "mailto:vinayaknandikole2158@gmail.com", iconKey: "gmail" },
+    { name: "instagram", url: "https://www.instagram.com/vinayak.nandikole", iconKey: "instagram" },
+    { name: "twitter", url: "https://x.com/vinayak_9112", iconKey: "twitter" },
+    { name: "phone", url: "tel:+918830231912", iconKey: "phone" },
   ],
 };
