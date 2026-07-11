@@ -224,7 +224,8 @@ body::after {
 .work__group::after { content: ""; flex: 1; height: 1px; background: var(--border); }
 .work__grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
 .pcard { position: relative; background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-lg); padding: 28px; transition: 0.3s var(--ease); display: flex; flex-direction: column; overflow: hidden; }
-.pcard::before { content: ""; position: absolute; inset: 0; background: radial-gradient(600px circle at 50% 0%, rgba(59, 130, 246, 0.09), transparent 45%); opacity: 0; transition: 0.3s; }
+.pcard::before { content: ""; position: absolute; inset: 0; background: radial-gradient(600px circle at 50% 0%, rgba(59, 130, 246, 0.09), transparent 45%); opacity: 0; transition: 0.3s; pointer-events: none; }
+.pcard__link { position: relative; z-index: 2; }
 .pcard:hover { transform: translateY(-6px); border-color: var(--border-2); box-shadow: 0 24px 50px -24px rgba(0, 0, 0, 0.8); }
 .pcard:hover::before { opacity: 1; }
 .pcard--featured { grid-column: 1 / -1; border-color: rgba(59, 130, 246, 0.4); background: linear-gradient(160deg, rgba(59, 130, 246, 0.08), var(--surface) 45%); }
