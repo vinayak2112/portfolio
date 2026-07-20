@@ -105,6 +105,7 @@ export const skillsData = {
   kicker: "what i build with",
   subheading: "Technologies I use day to day",
   skills: [
+    { name: "Claude Code", iconKey: "claudecode" },
     { name: "React", iconKey: "react" },
     { name: "Redux", iconKey: "redux" },
     { name: "TypeScript", iconKey: "typescript" },
@@ -124,7 +125,6 @@ export const skillsData = {
   ],
   focusAreas: [
     "Anthropic Claude API",
-    "Claude Code",
     "MCP (Model Context Protocol)",
     "LangGraph",
     "Agentic / Multi-Agent Systems",
@@ -278,6 +278,12 @@ export const achievementsData = {
       name: "Claude Code 101",
       issuer: "Anthropic",
       link: "https://verify.skilljar.com/c/5o4gnsvq43d7",
+    },
+    {
+      iconKey: "anthropic",
+      name: "Claude Platform 101",
+      issuer: "Anthropic",
+      link: "https://verify.skilljar.com/c/z4wtdwk3an4a",
     },
     {
       iconKey: "awsCert",
