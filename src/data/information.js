@@ -7,12 +7,13 @@ export const personalInfo = {
   title: "Full-Stack Engineer",
   roles: [
     "Full-Stack Engineer",
+    "Web Development Manager",
     "AI-Assisted Builder",
     "Automation Engineer",
     "Agentic Systems + MERN",
   ],
   tagline:
-    "I build production web platforms serving up to 50K applicants/year at Teach For India, and I'm going deep on AI-assisted development, agentic workflows (Claude Code, MCP), and automation.",
+    "I lead web development at Teach For India and ship production platforms serving up to 50K applicants/year. Currently leading Project Saturn (a role-based student-analytics platform) and going deep on AI-assisted development, agentic workflows (Claude Code, MCP), and automation.",
   github: "https://github.com/vinnu9112",
   linkedin: "https://www.linkedin.com/in/vinayak-nandikole",
   email: "vinayaknandikole2158@gmail.com",
@@ -22,7 +23,7 @@ export const personalInfo = {
 
 // Hero quick-stats + impact band
 export const stats = [
-  { value: "3.5+", label: "Years shipping" },
+  { value: "4+", label: "Years shipping" },
   { value: "50K", label: "Applicants / yr served" },
   { value: "2,000+", label: "Commits" },
   { value: "6+", label: "Production platforms" },
@@ -45,9 +46,9 @@ export const aboutData = {
   mobileHeading: "About",
   kicker: "who i am",
   paragraphs: [
-    "I'm a Full-Stack Engineer on the Teach For India technology team and a primary contributor (2,000+ commits) across three production portals, including the Fellowship platform that serves up to 50K applicants a year.",
-    "My core stack is React, Node.js, Express and MongoDB, with deep work in Salesforce integration, Algolia search, video proctoring (TensorFlow.js) and queue-driven pipelines on Bull + Redis.",
-    "Lately I build with AI as a first-class tool: Claude Code agentic workflows (slash commands, subagents, MCP), a multi-agent SDLC mesh with LangGraph, and CI/CD automation. I like turning tangled enterprise workflows into clean, automated, reliable products.",
+    "I'm a Full-Stack Engineer and now Web Development Manager at Teach For India, leading the web team and mentoring interns. Over 4+ years I've been a primary contributor (2,000+ commits) across production portals, including the Fellowship platform that serves up to 50K applicants a year.",
+    "My core stack is React, Node.js, Express and MongoDB, with deep work in Salesforce integration, Algolia search, video proctoring (TensorFlow.js), AssemblyAI transcription, and queue-driven pipelines on Bull + Redis.",
+    "I'm currently lead developer of Project Saturn, a role-based student-analytics platform, and I build with AI as a first-class tool: Claude Code agentic workflows (slash commands, subagents, MCP), a multi-agent SDLC mesh with LangGraph, and CI/CD automation. I like turning tangled enterprise workflows into clean, automated, reliable products.",
   ],
   competencies: [
     "AI-Assisted Development",
@@ -74,8 +75,19 @@ export const experienceData = {
   experiences: [
     {
       company: "Teach For India",
+      role: "Manager, Web Development",
+      period: "Aug 2026 - Present",
+      location: "Pune, India",
+      highlights: [
+        "Promoted to Manager, Web Development; lead the web team's roadmap and delivery, and mentor 2 engineering interns (one building an automated testing suite for the web apps, one shipping features across web projects)",
+        "Lead developer of Project Saturn (SAT), a role-based student-analytics platform (primary contributor, 260+ commits): built its 9-role RBAC + server-enforced data-scoping and the role-scoped analytics 'employee views' (Fellow/PM/PL/CD/National), driving toward a phased first-city pilot (Sept 2026)",
+        "Own SAT's BullMQ analytics-snapshot and Salesforce sync workers and the marks-entry/publishing workflow; hardened analytics correctness with pure calculators pinned to a reference TDD test harness",
+      ],
+    },
+    {
+      company: "Teach For India",
       role: "Associate, Web Development",
-      period: "Aug 2023 - Present",
+      period: "Aug 2023 - Aug 2026",
       location: "Pune, India",
       highlights: [
         "Primary contributor (2,000+ commits) across three production portals - Fellowship (up to 50K applicants/year), Volunteer and Internship; led the Volunteer matching-2.0 revamp end-to-end",
@@ -130,6 +142,8 @@ export const skillsData = {
     "Agentic / Multi-Agent Systems",
     "Prompt Engineering",
     "Workflow Automation",
+    "AssemblyAI (speech-to-text)",
+    "RBAC / Data Scoping",
     "REST APIs",
     "Microservices",
     "Bull / BullMQ Queues",
@@ -173,9 +187,9 @@ export const projectsData = {
       title: "Fellowship Application Portal",
       company: "Teach For India",
       category: "Full-Stack",
-      tech: "React 18 • Node.js • MongoDB • Bull/Redis • TensorFlow.js • Whisper • AWS S3",
+      tech: "React 18 • Node.js • MongoDB • Bull/Redis • TensorFlow.js • AssemblyAI • AWS S3",
       description:
-        "A 3-app MERN monorepo (Express API, React 18 portal, React admin) serving up to 50K applicants/year. Cohort-scoped MongoDB collections, an in-house assessment engine, browser-based video proctoring with in-browser TensorFlow.js face verification, Whisper transcription and dynamic PDF generation.",
+        "A 3-app MERN monorepo (Express API, React 18 portal, React admin) serving up to 50K applicants/year. Cohort-scoped MongoDB collections, an in-house assessment engine, browser-based video proctoring with in-browser TensorFlow.js face verification, AssemblyAI transcription (accuracy, language switching, filler-word detection) and dynamic PDF generation.",
       highlights: ["50K applicants/yr", "In-house assessments", "Video proctoring"],
       link: "https://apply.teachforindia.org/",
     },
@@ -203,10 +217,10 @@ export const projectsData = {
       title: "Student Achievement Tracker (SAT)",
       company: "Teach For India",
       category: "Full-Stack",
-      tech: "TypeScript • Express • Prisma • PostgreSQL • React • Vite • BullMQ • AWS ECS",
+      tech: "TypeScript • Express • Prisma • PostgreSQL • BullMQ • React • Vite • MUI • Recharts • AWS ECS",
       description:
-        "Owning and extending an enterprise TypeScript monorepo that tracks student assessment data across 8 cities. Express + Prisma + PostgreSQL API, Vite + React frontend, a BullMQ worker and a Salesforce sync, on AWS ECS + S3/CloudFront CI/CD.",
-      highlights: ["TypeScript monorepo", "Prisma + Postgres", "AWS ECS CI/CD"],
+        "Lead developer (260+ commits) of a role-based student-analytics platform tracking assessment records across 8 cities, 433 schools and 28,000+ students. Built a 9-role RBAC + server-enforced data-scoping layer and the role-scoped analytics 'employee views' (Fellow/PM/PL/CD/National), plus BullMQ snapshot + Salesforce sync workers and a marks-entry/publishing workflow. Heading to a phased first-city pilot (Sept 2026).",
+      highlights: ["Lead dev · 260+ commits", "9-role RBAC + data scoping", "Role-scoped analytics"],
       link: "https://saturn.teachforindia.org/",
     },
   ],
