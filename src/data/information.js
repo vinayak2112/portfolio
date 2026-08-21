@@ -10,10 +10,10 @@ export const personalInfo = {
     "Web Development Manager",
     "AI-Assisted Builder",
     "Automation Engineer",
-    "Agentic Systems + MERN",
+    "DevOps + MERN",
   ],
   tagline:
-    "I lead web development at Teach For India and ship production platforms serving up to 50K applicants/year. Currently leading Project Saturn (a role-based student-analytics platform) and going deep on AI-assisted development, agentic workflows (Claude Code, MCP), and automation.",
+    "I lead web development at Teach For India and ship production platforms serving up to 50K applicants/year. Currently leading Project Saturn (which analyzes students' Reading Comprehension and Math assessment results through role-based dashboards) and going deep on AI-assisted development, agentic workflows (Claude Code, MCP), and automation.",
   github: "https://github.com/vinnu9112",
   linkedin: "https://www.linkedin.com/in/vinayak-nandikole",
   email: "vinayaknandikole2158@gmail.com",
@@ -48,7 +48,7 @@ export const aboutData = {
   paragraphs: [
     "I'm a Full-Stack Engineer and now Web Development Manager at Teach For India, leading the web team and mentoring interns. Over 4+ years I've been a primary contributor (2,000+ commits) across production portals, including the Fellowship platform that serves up to 50K applicants a year.",
     "My core stack is React, Node.js, Express and MongoDB, with deep work in Salesforce integration, Algolia search, video proctoring (TensorFlow.js), AssemblyAI transcription, and queue-driven pipelines on Bull + Redis.",
-    "I'm currently lead developer of Project Saturn, a role-based student-analytics platform, and I build with AI as a first-class tool: Claude Code agentic workflows (slash commands, subagents, MCP), a multi-agent SDLC mesh with LangGraph, and CI/CD automation. I like turning tangled enterprise workflows into clean, automated, reliable products.",
+    "I'm currently lead developer of Project Saturn, which analyzes students' Reading Comprehension and Math assessment results through role-based dashboards, and I build with AI as a first-class tool: Claude Code agentic workflows (slash commands, subagents, MCP), CI/CD automation, and cloud/DevOps re-platforming. I like turning tangled enterprise workflows into clean, automated, reliable products.",
   ],
   competencies: [
     "AI-Assisted Development",
@@ -138,8 +138,7 @@ export const skillsData = {
   focusAreas: [
     "Anthropic Claude API",
     "MCP (Model Context Protocol)",
-    "LangGraph",
-    "Agentic / Multi-Agent Systems",
+    "Agentic Workflows / Subagents",
     "Prompt Engineering",
     "Workflow Automation",
     "AssemblyAI (speech-to-text)",
@@ -163,14 +162,13 @@ export const projectsData = {
   subheading: "Production platforms, AI automation and developer tooling",
   professionalProjects: [
     {
-      title: "CATIA Agentic Mesh",
-      company: "Freelance",
+      title: "BAFL Platform: Cloud Re-Hosting & DevOps",
+      company: "Freelance · Build Athletes for Life",
       category: "AI & Automation",
-      featured: true,
-      tech: "Python • LangGraph • Claude API • MCP • FastAPI • Docker • Azure",
+      tech: "Python • FastAPI • SQLAlchemy • PostgreSQL (Neon) • React • Netlify • Render • IaC",
       description:
-        "A multi-agent mesh that automates the SDLC for CATIA customizations across Jira, Confluence, HP-ALM, GitLab and ServiceNow. Orchestrated with LangGraph and Claude (Opus/Sonnet/Haiku routing), structural human-in-the-loop with RBAC-gated approvals, and 7 MCP servers. In active use by the client's engineering team.",
-      highlights: ["Multi-agent / LangGraph", "7 MCP servers", "Human-in-the-loop"],
+        "DevOps / re-platforming consultant for a youth-sports non-profit. Consolidated two separate React and FastAPI repositories into a single monorepo with full git history preserved, diagnosed a production outage (free-tier Postgres inactivity pauses + serverless cold starts) and re-architected the hosting on Netlify + Render + Neon serverless Postgres with an infrastructure-as-code deploy blueprint, plus a database-aware /health/db readiness endpoint for uptime monitoring and DB keep-alive.",
+      highlights: ["Monorepo + full history", "Re-architected hosting", "IaC + health checks"],
       link: "https://github.com/vinnu9112",
     },
     {
@@ -217,9 +215,10 @@ export const projectsData = {
       title: "Student Achievement Tracker (SAT)",
       company: "Teach For India",
       category: "Full-Stack",
+      featured: true,
       tech: "TypeScript • Express • Prisma • PostgreSQL • BullMQ • React • Vite • MUI • Recharts • AWS ECS",
       description:
-        "Lead developer (260+ commits) of a role-based student-analytics platform tracking assessment records across 8 cities, 433 schools and 28,000+ students. Built a 9-role RBAC + server-enforced data-scoping layer and the role-scoped analytics 'employee views' (Fellow/PM/PL/CD/National), plus BullMQ snapshot + Salesforce sync workers and a marks-entry/publishing workflow. Heading to a phased first-city pilot (Sept 2026).",
+        "Lead developer (260+ commits) of a platform that analyzes students' Reading Comprehension (RC) and Math assessment marks and surfaces role-based performance dashboards to teaching staff, across 8 cities, 433 schools and 28,000+ students. Built a 9-role RBAC + server-enforced data-scoping layer and the role-scoped analytics 'employee views' (Fellow/PM/PL/CD/National), plus BullMQ snapshot + Salesforce sync workers and a marks-entry/publishing workflow. Heading to a phased first-city pilot (Sept 2026).",
       highlights: ["Lead dev · 260+ commits", "9-role RBAC + data scoping", "Role-scoped analytics"],
       link: "https://saturn.teachforindia.org/",
     },
