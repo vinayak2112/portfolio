@@ -80,7 +80,7 @@ export const experienceData = {
       location: "Pune, India",
       highlights: [
         "Promoted to Manager, Web Development; lead the web team's roadmap and delivery, and mentor 2 engineering interns (one building an automated testing suite for the web apps, one shipping features across web projects)",
-        "Lead developer of Project Saturn (SAT), a role-based student-analytics platform (primary contributor, 260+ commits): built its 9-role RBAC + server-enforced data-scoping and the role-scoped analytics 'employee views' (Fellow/PM/PL/CD/National), driving toward a phased first-city pilot (Sept 2026)",
+        "Lead developer of Project Saturn (SAT), a role-based student-analytics platform (primary contributor, 390+ commits): built its 9-role RBAC + server-enforced data-scoping and the role-scoped analytics 'employee views' (Fellow/PM/PL/CD/National), and shipped the first-city (Gurugram) pilot with all modules complete and fewer than 10 production issues",
         "Own SAT's BullMQ analytics-snapshot and Salesforce sync workers and the marks-entry/publishing workflow; hardened analytics correctness with pure calculators pinned to a reference TDD test harness",
       ],
     },
@@ -218,8 +218,8 @@ export const projectsData = {
       featured: true,
       tech: "TypeScript • Express • Prisma • PostgreSQL • BullMQ • React • Vite • MUI • Recharts • AWS ECS",
       description:
-        "Lead developer (260+ commits) of a platform that analyzes students' Reading Comprehension (RC) and Math assessment marks and surfaces role-based performance dashboards to teaching staff, across 8 cities, 433 schools and 28,000+ students. Built a 9-role RBAC + server-enforced data-scoping layer and the role-scoped analytics 'employee views' (Fellow/PM/PL/CD/National), plus BullMQ snapshot + Salesforce sync workers and a marks-entry/publishing workflow. Heading to a phased first-city pilot (Sept 2026).",
-      highlights: ["Lead dev · 260+ commits", "9-role RBAC + data scoping", "Role-scoped analytics"],
+        "Lead developer (390+ commits) of a platform that analyzes students' Reading Comprehension (RC) and Math assessment marks and surfaces role-based performance dashboards to teaching staff, across 8 cities, 433 schools and 28,000+ students. Built a 9-role RBAC + server-enforced data-scoping layer and the role-scoped analytics 'employee views' (Fellow/PM/PL/CD/National), plus BullMQ snapshot + Salesforce sync workers and a marks-entry/publishing workflow. Shipped the first-city (Gurugram) pilot with all modules complete and fewer than 10 production issues.",
+      highlights: ["Lead dev · 390+ commits", "Gurugram pilot shipped", "9-role RBAC + data scoping"],
       link: "https://saturn.teachforindia.org/",
     },
   ],
